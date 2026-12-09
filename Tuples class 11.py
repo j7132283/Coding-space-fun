@@ -13,5 +13,7 @@ for i in range(len(a)):
     print(a[i])'''
 
 a=(9,2,3,4,4)
-b=sorted(a)
-print(b)
+f,b,c,d,e=a
+f=15
+a=(f,b,c,d,e)
+print(a)
